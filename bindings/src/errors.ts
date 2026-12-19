@@ -239,12 +239,17 @@ export const ERROR_MESSAGES: Readonly<Record<ErrorCode, string>> = {
     "No pending treasury is set for accept_treasury.",
   [ErrorCode.DuplicateResolver]:
     "The same address appears more than once in the resolver configuration.",
+  [ErrorCode.DirectUnpauseBlocked]:
+    "Unpausing requires the timelocked queue_unpause_contract and execute_unpause_contract flow.",
+  [ErrorCode.InvalidSplitBps]:
+    "The payee share in a split resolution must be between 0 and 10,000 basis points.",
   [ErrorCode.EvidenceLimitReached]:
     "The escrow's dispute evidence log has reached its maximum number of entries.",
   [ErrorCode.DirectUnpauseBlocked]:
     "Direct unpause is disabled; unpause through the timelock instead.",
   [ErrorCode.InvalidSplitBps]:
     "Split basis points must be at most 10,000 (100%).",
+    "The dispute evidence limit has been reached; include remaining evidence off-chain.",
 };
 
 /**
